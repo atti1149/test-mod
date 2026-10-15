@@ -2,10 +2,12 @@ package net.pi_guy.mod1;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import net.pi_guy.mod1.datagen.ModModelProvider;
 
 public class Mod1DataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
-
+		var pack = fabricDataGenerator.createPack();
+		pack.addProvider(ModModelProvider::new);
 	}
 }
