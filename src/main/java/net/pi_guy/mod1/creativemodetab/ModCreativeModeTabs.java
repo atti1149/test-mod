@@ -8,6 +8,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.pi_guy.mod1.Mod1;
+import net.pi_guy.mod1.block.ModBlocks;
 import net.pi_guy.mod1.item.ModItems;
 
 public class ModCreativeModeTabs {
@@ -21,6 +22,17 @@ public class ModCreativeModeTabs {
 
                     })
                 .build());
+    public static final CreativeModeTab FLUORITE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(Mod1.MOD_ID,"fluorite_blocks"),
+            FabricCreativeModeTab.builder().icon(()->new ItemStack(ModBlocks.FLUORITE_BLOCK))
+                    .title(Component.translatable("creativemodetab.mod-1.fluorite_blocks"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModBlocks.FLUORITE_BLOCK);
+                        output.accept(ModBlocks.RAW_FLUORITE_BLOCK);
+                        output.accept(ModBlocks.RAINBOW_WATCHER);
+                        output.accept(ModBlocks.MYSTIC_BLOCK);
+                    })
+                    .build());
 
 
     public static void registerModCreativeModeTabs(){

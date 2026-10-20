@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.pi_guy.mod1.block.ModBlocks;
 import net.pi_guy.mod1.item.ModItems;
 
 public class ModModelProvider extends FabricModelProvider {
@@ -15,7 +16,10 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
-
+        blockModelGenerators.createTrivialCube(ModBlocks.FLUORITE_BLOCK);
+        blockModelGenerators.createTrivialCube(ModBlocks.RAW_FLUORITE_BLOCK);
+        blockModelGenerators.createTrivialCube(ModBlocks.RAINBOW_WATCHER);
+        blockModelGenerators.createTrivialCube(ModBlocks.MYSTIC_BLOCK);
     }
 
     @Override

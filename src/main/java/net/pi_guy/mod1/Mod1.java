@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import net.pi_guy.mod1.block.ModBlocks;
 import net.pi_guy.mod1.creativemodetab.ModCreativeModeTabs;
 import net.pi_guy.mod1.item.ModItems;
 import org.slf4j.Logger;
@@ -17,7 +18,9 @@ public class Mod1 implements ModInitializer {
 	public void onInitialize() {
 		LOGGER.info("Hello Fabric world!");
 		ModCreativeModeTabs.registerModCreativeModeTabs();
+
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {
