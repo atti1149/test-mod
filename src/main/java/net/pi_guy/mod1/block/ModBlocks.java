@@ -23,11 +23,15 @@ public class ModBlocks {
             .requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER)));
     public static final Block MYSTIC_BLOCK=registerBlock("mystic_block",properties -> new Block(properties.strength(4f)
             .requiresCorrectToolForDrops().sound(SoundType.WOOL)));
+    public static final Block ALIEN_OIL_BLOCK=registerBlock("alien_oil_block",properties -> new Block(properties.strength(4f)
+            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
 
 
 
-
+    public static ResourceKey<Block> getRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+    }
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Mod1.MOD_ID,name))));
         registerBlockItem(name, toRegister);

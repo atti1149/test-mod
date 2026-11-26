@@ -19,6 +19,7 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.FLUORITE);
                         output.accept(ModItems.RAW_FLUORITE);
+                        output.accept(ModItems.ALIEN_OIL);
 
                     })
                 .build());
@@ -31,6 +32,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_FLUORITE_BLOCK);
                         output.accept(ModBlocks.RAINBOW_WATCHER);
                         output.accept(ModBlocks.MYSTIC_BLOCK);
+                        output.accept(ModBlocks.ALIEN_OIL_BLOCK);
                     })
                     .build());
 

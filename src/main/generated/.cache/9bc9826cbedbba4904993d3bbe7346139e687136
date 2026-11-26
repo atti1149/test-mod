@@ -1,17 +1,22 @@
 // 26.3	-999999999-01-01T00:00:00	Mod 1/Model Definitions
+35bcbb51e8f89ed53f9c2e39926a7125193921eb assets/mod-1/blockstates/alien_oil_block.json
 51b279436c535e13a192bc8c8ae7f8faa6fd816d assets/mod-1/blockstates/fluorite_block.json
 c2230485abb4000e9e12fb62dea443ec49d34606 assets/mod-1/blockstates/mystic_block.json
 9d45624dab0915381a084d08c544768cc5171733 assets/mod-1/blockstates/rainbow_watcher.json
 862f16e0fe1f4bd6755b2a95c65cca300a2ea401 assets/mod-1/blockstates/raw_fluorite_block.json
+33e4dd99a05667334891d9f5ed4aa3c1fef41ce5 assets/mod-1/items/alien_oil.json
+236c661f722bdc1d831e72e1175150322379fdad assets/mod-1/items/alien_oil_block.json
 1e427fb0a0e5ada60e910943fb3381665f8d2ac9 assets/mod-1/items/fluorite.json
 b8dd5ad9082c1ba8cf4c6b3b3744b99f1d68a63b assets/mod-1/items/fluorite_block.json
 3ac9489b6f46b81737a4d3ab47db8b5248917653 assets/mod-1/items/mystic_block.json
 46cc7aeb0bcd798c77e3be6db3e6bf1cbe572cf3 assets/mod-1/items/rainbow_watcher.json
 e2d4896943be8305b08e6e69492ad669e2ef5b04 assets/mod-1/items/raw_fluorite.json
 ad5fa490f4333d51a7a9b672f6c13386e69db3b7 assets/mod-1/items/raw_fluorite_block.json
+79519b68a39730a82512d5b32efd8d21264bfa21 assets/mod-1/models/block/alien_oil_block.json
 54c202d9fa2220193a70a2fa370fb06df0950179 assets/mod-1/models/block/fluorite_block.json
 da6dc5ffd4d675fd530486295f893c2e8d59af0f assets/mod-1/models/block/mystic_block.json
 f3c255aeaad0fc57596d375ec8d81220aeaac78f assets/mod-1/models/block/rainbow_watcher.json
 029ade746ba2ef1977bb682a6563115a84d36047 assets/mod-1/models/block/raw_fluorite_block.json
+4e797c2d7e181dc3b96afcd14cefb54b6cf51fc6 assets/mod-1/models/item/alien_oil.json
 993eb207926a56d99e34c3416df7b8fce5cc4f8e assets/mod-1/models/item/fluorite.json
 7f3cbdf4f9ff2a8d708fd6bdf2c00f5ca1612b2e assets/mod-1/models/item/raw_fluorite.json

@@ -1,11 +1,13 @@
 {
   "item.mod-1.fluorite": "Fluorite",
   "item.mod-1.raw_fluorite": "Raw Fluorite",
+  "item.mod-1.alien_oil": "Alien Oil",
 
   "block.mod-1.fluorite_block": "Block of Fluorite",
   "block.mod-1.raw_fluorite_block": "Block of Raw Fluorite",
   "block.mod-1.rainbow_watcher": "Rainbow Watcher",
   "block.mod-1.mystic_block": "Mystic Block",
+  "block.mod-1.alien_oil_block": "Block of Alien Oil",
 
   "creativemodetab.mod-1.fluorite_items": "Fluorite Items",
   "creativemodetab.mod-1.fluorite_blocks": "Fluorite Blocks"

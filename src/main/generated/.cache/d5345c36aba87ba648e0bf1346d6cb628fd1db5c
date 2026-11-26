@@ -1,0 +1,6 @@
+// 26.3	-999999999-01-01T00:00:00	Mod 1/Block Loot Tables
+31f47ab29f28baac45d23df48880502377de40e2 data/mod-1/loot_table/blocks/alien_oil_block.json
+a8186159a439c8a2184e127d732e9cc9d8fec458 data/mod-1/loot_table/blocks/fluorite_block.json
+5596c74d2b334397ee0c4643871432f341da6661 data/mod-1/loot_table/blocks/mystic_block.json
+2b18945e6426f3cda5893305d18d83bb623840ec data/mod-1/loot_table/blocks/rainbow_watcher.json
+751f8b6173a3e0ecf87c64d56f228937c2d3dce7 data/mod-1/loot_table/blocks/raw_fluorite_block.json
