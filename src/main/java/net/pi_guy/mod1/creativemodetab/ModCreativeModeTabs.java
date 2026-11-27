@@ -36,6 +36,16 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MYSTIC_BLOCK);
                     })
                     .build());
+    public static final CreativeModeTab FLUORITE_FOOD_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(Mod1.MOD_ID,"fluorite_foods"),
+            FabricCreativeModeTab.builder().icon(()->new ItemStack(ModItems.STRAWBERRY))
+                    .title(Component.translatable("creativemodetab.mod-1.fluorite_foods"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.STRAWBERRY);
+                        output.accept(ModItems.HEALTHY_GOOP);
+                        output.accept(ModItems.TOXIC_GOOP);
+                    })
+                    .build());
 
 
     public static void registerModCreativeModeTabs(){

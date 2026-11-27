@@ -3,6 +3,9 @@
   "item.mod-1.raw_fluorite": "Raw Fluorite",
   "item.mod-1.alien_oil": "Alien Oil",
   "item.mod-1.chisel": "Chisel",
+  "item.mod-1.strawberry": "Strawberry",
+  "item.mod-1.healthy_goop": "Healthy Goop",
+  "item.mod-1.toxic_goop": "Toxic Goop",
 
   "block.mod-1.fluorite_block": "Block of Fluorite",
   "block.mod-1.raw_fluorite_block": "Block of Raw Fluorite",
@@ -11,5 +14,6 @@
   "block.mod-1.mystic_block": "Mystic Block",
 
   "creativemodetab.mod-1.fluorite_items": "Fluorite Items",
-  "creativemodetab.mod-1.fluorite_blocks": "Fluorite Blocks"
+  "creativemodetab.mod-1.fluorite_blocks": "Fluorite Blocks",
+  "creativemodetab.mod-1.fluorite_foods": "Fluorite Food"
 }
