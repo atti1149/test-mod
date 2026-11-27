@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "mod-1:fluorite_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "mod-1:fluorite"
+  }
+}

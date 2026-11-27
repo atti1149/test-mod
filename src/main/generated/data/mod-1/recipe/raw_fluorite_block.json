@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "fluorite",
+  "key": {
+    "R": "mod-1:raw_fluorite"
+  },
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "mod-1:raw_fluorite_block"
+  }
+}
