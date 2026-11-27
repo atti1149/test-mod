@@ -32,8 +32,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.FLUORITE_BLOCK);
                         output.accept(ModBlocks.RAW_FLUORITE_BLOCK);
                         output.accept(ModBlocks.RAINBOW_WATCHER);
-                        output.accept(ModBlocks.MYSTIC_BLOCK);
                         output.accept(ModBlocks.ALIEN_OIL_BLOCK);
+                        output.accept(ModBlocks.MYSTIC_BLOCK);
                     })
                     .build());
 

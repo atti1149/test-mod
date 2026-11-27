@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.pi_guy.mod1.Mod1;
+import net.pi_guy.mod1.block.custom.MysticBlock;
 
 import java.util.function.Function;
 
@@ -21,10 +22,11 @@ public class ModBlocks {
             .requiresCorrectToolForDrops().sound(SoundType.NETHERRACK)));
     public static final Block RAINBOW_WATCHER=registerBlock("rainbow_watcher", properties -> new Block(properties.strength(4f)
             .requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER)));
-    public static final Block MYSTIC_BLOCK=registerBlock("mystic_block",properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.WOOL)));
     public static final Block ALIEN_OIL_BLOCK=registerBlock("alien_oil_block",properties -> new Block(properties.strength(4f)
             .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+    public static final Block MYSTIC_BLOCK=registerBlock("mystic_block",properties -> new MysticBlock(properties.strength(2f)
+            .requiresCorrectToolForDrops().sound(SoundType.WOOL)));
+
 
 
 

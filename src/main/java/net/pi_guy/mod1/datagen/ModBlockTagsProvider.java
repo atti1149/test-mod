@@ -20,9 +20,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.RAW_FLUORITE_BLOCK))
-                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER))
-                .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK));
+                .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BLOCK))
@@ -30,7 +30,6 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
-                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER));
     }
 }

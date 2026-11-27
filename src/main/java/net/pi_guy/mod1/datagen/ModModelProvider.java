@@ -19,8 +19,8 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createTrivialCube(ModBlocks.FLUORITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAW_FLUORITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAINBOW_WATCHER);
-        blockModelGenerators.createTrivialCube(ModBlocks.MYSTIC_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.ALIEN_OIL_BLOCK);
+        blockModelGenerators.createTrivialCube(ModBlocks.MYSTIC_BLOCK);
     }
 
     @Override

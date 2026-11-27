@@ -2,8 +2,8 @@
   "values": [
     "mod-1:fluorite_block",
     "mod-1:raw_fluorite_block",
-    "mod-1:mystic_block",
     "mod-1:rainbow_watcher",
-    "mod-1:alien_oil_block"
+    "mod-1:alien_oil_block",
+    "mod-1:mystic_block"
   ]
 }
