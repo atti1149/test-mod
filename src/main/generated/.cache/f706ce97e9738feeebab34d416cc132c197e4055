@@ -2,6 +2,7 @@
 aca324e31455bac60c4399b2a06935215e731e14 data/mod-1/advancement/recipes/building_blocks/fluorite_block.json
 883fc21248ec2a2db14c09872c3891cd89ff0e7f data/mod-1/advancement/recipes/misc/alien_oil_from_blasting_alien_oil_block.json
 e7745bca40a7143a06640b3b4054bf6de544a37b data/mod-1/advancement/recipes/misc/alien_oil_from_smelting_alien_oil_block.json
+44244baf4d93ec5d22bb4fbee54124aa97e6b5ff data/mod-1/advancement/recipes/misc/chisel.json
 a5812371037124621772ec7abb1a37960dd6a4fa data/mod-1/advancement/recipes/misc/fluorite.json
 35985afc8f20590998af4664197731071d4256ff data/mod-1/advancement/recipes/misc/fluorite_from_blasting_raw_fluorite.json
 38a5aa7720369ee30935a1997842e55eee627dad data/mod-1/advancement/recipes/misc/fluorite_from_smelting_raw_fluorite.json
@@ -9,6 +10,7 @@ a5812371037124621772ec7abb1a37960dd6a4fa data/mod-1/advancement/recipes/misc/flu
 0f47cc08853179cd5bdffc91c6e4d77d256e28f6 data/mod-1/advancement/recipes/misc/raw_fluorite_block.json
 cd0b6dd921f444401437a4260f9e62b31fc573ab data/mod-1/recipe/alien_oil_from_blasting_alien_oil_block.json
 44c46dbcc208179cfdbd83c5f0baaec7e5419ef4 data/mod-1/recipe/alien_oil_from_smelting_alien_oil_block.json
+75de16fe4cf6ea6a19a4fbfdddf24f89fa4d450e data/mod-1/recipe/chisel.json
 44894bbc85df7a29aed5ea47279a6c65dea10b47 data/mod-1/recipe/fluorite.json
 00842b5da69dd0842c9ba636441799218bd443f9 data/mod-1/recipe/fluorite_block.json
 540732648056d9ab8ce47008da6086791447bd0f data/mod-1/recipe/fluorite_from_blasting_raw_fluorite.json
