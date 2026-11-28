@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "fluorite",
+  "ingredients": [
+    "mod-1:fluorite"
+  ],
+  "result": {
+    "id": "mod-1:fluorite_button"
+  }
+}

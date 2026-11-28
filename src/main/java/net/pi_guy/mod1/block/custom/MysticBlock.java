@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.pi_guy.mod1.item.ModItems;
+import net.pi_guy.mod1.tags.ModTags;
 
 public class MysticBlock extends Block {
     public MysticBlock(Properties properties) {
@@ -58,6 +59,6 @@ public class MysticBlock extends Block {
     }
 
     private boolean isValidItem(ItemStack item) {
-        return item.is(Items.COAL);
+        return item.is(ModTags.Items.TRANSFORMABLE_ITEMS_FOR_MYSTIC_BLOCK);
     }
 }

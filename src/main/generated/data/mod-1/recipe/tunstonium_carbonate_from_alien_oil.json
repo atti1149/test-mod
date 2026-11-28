@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tungsten",
+  "key": {
+    "A": "mod-1:alien_oil",
+    "T": "mod-1:tungsten_block"
+  },
+  "pattern": [
+    "AAA",
+    "ATA",
+    "AAA"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mod-1:tungstonium_carbonate"
+  }
+}

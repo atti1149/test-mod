@@ -12,8 +12,23 @@
   "block.mod-1.rainbow_watcher": "Rainbow Watcher",
   "block.mod-1.alien_oil_block": "Block of Alien Oil",
   "block.mod-1.mystic_block": "Mystic Block",
+  "block.mod-1.tungsten_block": "Block of Tungsten",
+  "block.mod-1.tungstonium_carbonate": "Tungstonium-Carbonate",
+
+  "block.mod-1.fluorite_stairs": "Fluorite Stairs",
+  "block.mod-1.fluorite_slab": "Fluorite Slab",
+  "block.mod-1.fluorite_button": "Fluorite Button",
+  "block.mod-1.fluorite_pressure_plate": "Fluorite Pressure Plate",
 
   "creativemodetab.mod-1.fluorite_items": "Fluorite Items",
   "creativemodetab.mod-1.fluorite_blocks": "Fluorite Blocks",
-  "creativemodetab.mod-1.fluorite_foods": "Fluorite Food"
+  "creativemodetab.mod-1.fluorite_foods": "Fluorite Food",
+
+  "tooltip.mod-1.chisel": "Press §eShift§r for more information!",
+  "tooltip.mod-1.chisel.shift_down": "Chisels Blocks into other blocks",
+  "tooltip.mod-1.toxic_goop": "Perhaps consider not eating this...",
+  "tooltip.mod-1.alien_oil.shift_down": "A strange variant of coal originating from another planet. §eTwice§r as efficient.",
+  "tooltip.mod-1.mystic_block": "Seems quite... §2MAGICAL§r",
+  "tooltip.mod-1.alien_oil": "Press §eShift§r for more information!",
+  "tooltip.mod-1.tungstonium_carbonate": "Better than §5Obsidian§"
 }

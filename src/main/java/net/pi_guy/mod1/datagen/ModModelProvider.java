@@ -16,11 +16,19 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
-        blockModelGenerators.createTrivialCube(ModBlocks.FLUORITE_BLOCK);
+        //blockModelGenerators.createTrivialCube(ModBlocks.FLUORITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAW_FLUORITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAINBOW_WATCHER);
         blockModelGenerators.createTrivialCube(ModBlocks.ALIEN_OIL_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.MYSTIC_BLOCK);
+        blockModelGenerators.createTrivialCube(ModBlocks.TUNGSTEN_BLOCK);
+        blockModelGenerators.createTrivialCube(ModBlocks.TUNGSTONIUM_CARBONATE);
+
+        blockModelGenerators.family(ModBlocks.FLUORITE_BLOCK)
+                .stairs(ModBlocks.FLUORITE_STAIRS)
+                .slab(ModBlocks.FLUORITE_SLAB)
+                .button(ModBlocks.FLUORITE_BUTTON)
+                .pressurePlate(ModBlocks.FLUORITE_PRESSURE_PLATE);
     }
 
     @Override

@@ -11,6 +11,7 @@ import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
 import net.pi_guy.mod1.block.ModBlocks;
@@ -57,6 +58,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModBlocks.RAW_FLUORITE_BLOCK), has(ModBlocks.RAW_FLUORITE_BLOCK))
                         .group("fluorite")
                         .save(output);
+
                 shaped(RecipeCategory.MISC, ModItems.CHISEL)
                         .pattern(" F")
                         .pattern("S ")
@@ -65,6 +67,50 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
                         .group("fluorite")
                         .save(output);
+
+                stairBuilder(ModBlocks.FLUORITE_STAIRS, Ingredient.of(ModBlocks.FLUORITE_BLOCK))
+                        .unlockedBy(getHasName(ModBlocks.FLUORITE_BLOCK),has(ModBlocks.FLUORITE_BLOCK))
+                        .group("fluorite")
+                        .save(output);
+
+                slab(RecipeCategory.BUILDING_BLOCKS,ModBlocks.FLUORITE_SLAB,ModBlocks.FLUORITE_BLOCK);
+
+                buttonBuilder(ModBlocks.FLUORITE_BUTTON, Ingredient.of(ModItems.FLUORITE))
+                        .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
+                        .group("fluorite")
+                        .save(output);
+
+                pressurePlate(ModBlocks.FLUORITE_PRESSURE_PLATE, ModItems.FLUORITE);
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE)
+                        .pattern("CCC")
+                        .pattern("CTC")
+                        .pattern("CCC")
+                        .define('C',Items.COAL)
+                        .define('T',ModBlocks.TUNGSTEN_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
+                        .group("tungsten")
+                        .save(output,"tunstonium_carbonate_from_coal");
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE)
+                        .pattern("CCC")
+                        .pattern("CTC")
+                        .pattern("CCC")
+                        .define('C',Items.CHARCOAL)
+                        .define('T',ModBlocks.TUNGSTEN_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
+                        .group("tungsten")
+                        .save(output,"tunstonium_carbonate_from_charcoal");
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE,2)
+                        .pattern("AAA")
+                        .pattern("ATA")
+                        .pattern("AAA")
+                        .define('A',ModItems.ALIEN_OIL)
+                        .define('T',ModBlocks.TUNGSTEN_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
+                        .group("tungsten")
+                        .save(output,"tunstonium_carbonate_from_alien_oil");
             }
         };
     }

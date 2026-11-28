@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tungsten",
+  "key": {
+    "C": "minecraft:coal",
+    "T": "mod-1:tungsten_block"
+  },
+  "pattern": [
+    "CCC",
+    "CTC",
+    "CCC"
+  ],
+  "result": {
+    "id": "mod-1:tungstonium_carbonate"
+  }
+}

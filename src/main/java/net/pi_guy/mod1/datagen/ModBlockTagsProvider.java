@@ -22,14 +22,28 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.RAW_FLUORITE_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER))
                 .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK))
-                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK));
+                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.RAW_FLUORITE_BLOCK))
-                .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK));
+                .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_PRESSURE_PLATE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_BUTTON))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
-                .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER));
+                .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE));
+
+
+        tag(BlockTags.STAIRS).add(ModBlocks.getRK(ModBlocks.FLUORITE_STAIRS));
+        tag(BlockTags.SLABS).add(ModBlocks.getRK(ModBlocks.FLUORITE_SLAB));
+        tag(BlockTags.PRESSURE_PLATES).add(ModBlocks.getRK(ModBlocks.FLUORITE_PRESSURE_PLATE));
+        tag(BlockTags.BUTTONS).add(ModBlocks.getRK(ModBlocks.FLUORITE_BUTTON));
     }
 }

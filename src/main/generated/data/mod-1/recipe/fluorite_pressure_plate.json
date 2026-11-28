@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "mod-1:fluorite"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "mod-1:fluorite_pressure_plate"
+  }
+}
