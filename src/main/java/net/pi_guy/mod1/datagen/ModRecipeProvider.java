@@ -44,6 +44,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 oreBlasting(ALIEN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.ALIEN_OIL,0.25f,200,"alien_oil");
 
                 nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.FLUORITE, RecipeCategory.BUILDING_BLOCKS, ModBlocks.FLUORITE_BLOCK);
+                nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTEN_BLOCK);
 
                 shaped(RecipeCategory.MISC, ModBlocks.RAW_FLUORITE_BLOCK)
                         .pattern("RR")
@@ -90,7 +91,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('T',ModBlocks.TUNGSTEN_BLOCK)
                         .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
                         .group("tungsten")
-                        .save(output,"tunstonium_carbonate_from_coal");
+                        .save(output,"tungstonium_carbonate_from_coal");
 
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE)
                         .pattern("CCC")
@@ -100,7 +101,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('T',ModBlocks.TUNGSTEN_BLOCK)
                         .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
                         .group("tungsten")
-                        .save(output,"tunstonium_carbonate_from_charcoal");
+                        .save(output,"tungstonium_carbonate_from_charcoal");
 
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE,2)
                         .pattern("AAA")

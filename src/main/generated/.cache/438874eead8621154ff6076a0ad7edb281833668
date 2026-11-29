@@ -1,8 +1,8 @@
 // 26.3	-999999999-01-01T00:00:00	Mod 1/Tags for minecraft:block
 b29dbb41da5ce56ede8b44cc05c942ea901229ba data/minecraft/tags/block/buttons.json
-79acf5f5b6466c6b9cbb8ed264ad02e1853e8d4b data/minecraft/tags/block/mineable/pickaxe.json
-3682ad83fe736cc4a7068505299ea469f6dbccf4 data/minecraft/tags/block/needs_diamond_tool.json
-c6ad98fab73215d874245af7f4b34ac95c1f79e8 data/minecraft/tags/block/needs_iron_tool.json
+51447e95af4119bd3ccf76af46ed59945afba233 data/minecraft/tags/block/mineable/pickaxe.json
+809a5322fcccf9e3cb81f949a72e2e5cc89b943e data/minecraft/tags/block/needs_diamond_tool.json
+a129a689406bc8041c0aba6f9df5d9db70028ea6 data/minecraft/tags/block/needs_iron_tool.json
 87729238ed74cf8edb51049a196248c03defce02 data/minecraft/tags/block/pressure_plates.json
 bbe1d06898fdc04a0b50a92a68a500ff51eccde2 data/minecraft/tags/block/slabs.json
 b2f312081c430f093c8ee5e57004564ea3b73aeb data/minecraft/tags/block/stairs.json

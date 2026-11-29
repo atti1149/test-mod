@@ -23,6 +23,8 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createTrivialCube(ModBlocks.MYSTIC_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.TUNGSTEN_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.TUNGSTONIUM_CARBONATE);
+        blockModelGenerators.createTrivialCube(ModBlocks.TUNGSTEN_ORE);
+        blockModelGenerators.createTrivialCube(ModBlocks.OCEANIUM_ORE);
 
         blockModelGenerators.family(ModBlocks.FLUORITE_BLOCK)
                 .stairs(ModBlocks.FLUORITE_STAIRS)
@@ -40,5 +42,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.STRAWBERRY, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.TOXIC_GOOP, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.HEALTHY_GOOP, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.TUNGSTEN_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.OCEANIUM_INGOT, ModelTemplates.FLAT_ITEM);
     }
 }

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipes": "mod-1:tunstonium_carbonate_from_coal"
+        "recipes": "mod-1:tungsten_ingot"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "mod-1:tunstonium_carbonate_from_coal"
+      "mod-1:tungsten_ingot"
     ]
   }
 }

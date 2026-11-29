@@ -20,6 +20,7 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.getRK(ModItems.FLUORITE))
                 .add(ModItems.getRK(Items.COAL))
                 .add(ModItems.getRK(Items.DIAMOND))
+                .add(ModItems.getRK(ModItems.OCEANIUM_INGOT))
                 .add(ModItems.getRK(Items.ANCIENT_DEBRIS));
     }
 

@@ -36,6 +36,8 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         add(ModBlocks.RAW_FLUORITE_BLOCK, createMultipleOreDrops(ModBlocks.RAW_FLUORITE_BLOCK, ModItems.RAW_FLUORITE, 3, 5));
         add(ModBlocks.ALIEN_OIL_BLOCK, createMultipleOreDrops(ModBlocks.ALIEN_OIL_BLOCK, ModItems.ALIEN_OIL, 4, 6));
+        add(ModBlocks.TUNGSTEN_ORE, createMultipleOreDrops(ModBlocks.TUNGSTEN_ORE, ModItems.TUNGSTEN_INGOT, 1, 3));
+        add(ModBlocks.TUNGSTEN_ORE, createMultipleOreDrops(ModBlocks.OCEANIUM_ORE, ModItems.OCEANIUM_INGOT, 1, 2));
 
         dropSelf(ModBlocks.FLUORITE_STAIRS);
         add(ModBlocks.FLUORITE_SLAB, this::createSlabItemTable);

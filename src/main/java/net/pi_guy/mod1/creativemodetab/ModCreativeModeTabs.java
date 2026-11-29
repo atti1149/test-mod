@@ -19,6 +19,8 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.FLUORITE);
                         output.accept(ModItems.RAW_FLUORITE);
+                        output.accept(ModItems.TUNGSTEN_INGOT);
+                        output.accept(ModItems.OCEANIUM_INGOT);
                         output.accept(ModItems.ALIEN_OIL);
                         output.accept(ModItems.CHISEL);
 
@@ -35,6 +37,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ALIEN_OIL_BLOCK);
                         output.accept(ModBlocks.TUNGSTEN_BLOCK);
                         output.accept(ModBlocks.TUNGSTONIUM_CARBONATE);
+                        output.accept(ModBlocks.TUNGSTEN_ORE);
+                        output.accept(ModBlocks.OCEANIUM_ORE);
 
                         output.accept(ModBlocks.MYSTIC_BLOCK);
 

@@ -42,9 +42,15 @@ public class ModBlocks {
     public static final Block TUNGSTEN_BLOCK=registerBlock("tungsten_block", properties -> new Block(properties.strength(7f,7f)
             .requiresCorrectToolForDrops().sound(SoundType.IRON)));
 
+    public static final Block TUNGSTEN_ORE=registerBlock("tungsten_ore", properties -> new Block(properties.strength(4f)
+            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
     public static final Block TUNGSTONIUM_CARBONATE=registerBlock("tungstonium_carbonate", properties -> new Block(properties.strength(100.0f, 1300.0f)
             .requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK)),
             Component.translatable("tooltip.mod-1.tungstonium_carbonate"));
+
+    public static final Block OCEANIUM_ORE = registerBlock("oceanium_ore", properties -> new Block(properties.strength(4f)
+            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
 
     //Stairs, Slabs, & others

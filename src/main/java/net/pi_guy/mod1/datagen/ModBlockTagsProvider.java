@@ -26,7 +26,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK))
-                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE));
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_ORE))
+                .add(ModBlocks.getRK(ModBlocks.OCEANIUM_ORE));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BLOCK))
@@ -34,11 +36,13 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.ALIEN_OIL_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_PRESSURE_PLATE))
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BUTTON))
-                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK));
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_ORE));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER))
-                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE));
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE))
+                .add(ModBlocks.getRK(ModBlocks.OCEANIUM_ORE));
 
 
         tag(BlockTags.STAIRS).add(ModBlocks.getRK(ModBlocks.FLUORITE_STAIRS));

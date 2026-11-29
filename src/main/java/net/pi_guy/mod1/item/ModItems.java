@@ -44,6 +44,10 @@ public class ModItems {
         }
     });
 
+    public static final Item TUNGSTEN_INGOT = registerItem("tungsten_ingot", Item::new);
+
+    public static final Item OCEANIUM_INGOT = registerItem("oceanium_ingot", Item::new);
+
 
     //Advanced Items
     public static final Item CHISEL=registerItem("chisel", properties -> new ChiselItem(properties.durability(32)));
