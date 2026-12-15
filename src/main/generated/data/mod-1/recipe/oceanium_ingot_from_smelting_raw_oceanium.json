@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "oceanium",
+  "ingredient": "mod-1:raw_oceanium",
+  "result": {
+    "id": "mod-1:oceanium_ingot"
+  }
+}

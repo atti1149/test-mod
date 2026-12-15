@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "tungsten",
+  "ingredient": "mod-1:raw_tungsten",
+  "result": {
+    "id": "mod-1:tungsten_ingot"
+  }
+}

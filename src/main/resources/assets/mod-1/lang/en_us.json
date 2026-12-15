@@ -8,6 +8,8 @@
   "item.mod-1.toxic_goop": "Toxic Goop",
   "item.mod-1.tungsten_ingot": "Tungsten Ingot",
   "item.mod-1.oceanium_ingot": "Oceanium Ingot",
+  "item.mod-1.raw_oceanium": "Raw Oceanium",
+  "item.mod-1.raw_tungsten": "Raw Tungsten",
 
   "block.mod-1.fluorite_block": "Block of Fluorite",
   "block.mod-1.raw_fluorite_block": "Block of Raw Fluorite",
@@ -17,6 +19,12 @@
   "block.mod-1.tungsten_block": "Block of Tungsten",
   "block.mod-1.tungstonium_carbonate": "Tungstonium-Carbonate",
   "block.mod-1.tungsten_ore": "Tungsten ore",
+
+  "block.mod-1.fluorite_fence": "Fluorite Fence",
+  "block.mod-1.fluorite_fence_gate": "Fluorite Fence Gate",
+  "block.mod-1.fluorite_wall": "Fluorite Wall",
+  "block.mod-1.fluorite_door": "Fluorite Door",
+  "block.mod-1.fluorite_trapdoor": "Fluorite Trapdoor",
 
   "block.mod-1.fluorite_stairs": "Fluorite Stairs",
   "block.mod-1.fluorite_slab": "Fluorite Slab",

@@ -23,6 +23,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.OCEANIUM_INGOT);
                         output.accept(ModItems.ALIEN_OIL);
                         output.accept(ModItems.CHISEL);
+                        output.accept(ModItems.RAW_OCEANIUM);
+                        output.accept(ModItems.RAW_TUNGSTEN);
 
                     })
                 .build());
@@ -37,8 +39,13 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ALIEN_OIL_BLOCK);
                         output.accept(ModBlocks.TUNGSTEN_BLOCK);
                         output.accept(ModBlocks.TUNGSTONIUM_CARBONATE);
+
                         output.accept(ModBlocks.TUNGSTEN_ORE);
                         output.accept(ModBlocks.OCEANIUM_ORE);
+
+                        output.accept(ModBlocks.FLUORITE_FENCE);
+                        output.accept(ModBlocks.FLUORITE_FENCE_GATE);
+                        output.accept(ModBlocks.FLUORITE_WALL);
 
                         output.accept(ModBlocks.MYSTIC_BLOCK);
 
@@ -47,6 +54,9 @@ public class ModCreativeModeTabs {
 
                         output.accept(ModBlocks.FLUORITE_BUTTON);
                         output.accept(ModBlocks.FLUORITE_PRESSURE_PLATE);
+
+                        output.accept(ModBlocks.FLUORITE_DOOR);
+                        output.accept(ModBlocks.FLUORITE_TRAPDOOR);
                     })
                     .build());
     public static final CreativeModeTab FLUORITE_FOOD_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,

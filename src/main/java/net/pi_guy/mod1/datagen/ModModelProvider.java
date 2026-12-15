@@ -30,7 +30,13 @@ public class ModModelProvider extends FabricModelProvider {
                 .stairs(ModBlocks.FLUORITE_STAIRS)
                 .slab(ModBlocks.FLUORITE_SLAB)
                 .button(ModBlocks.FLUORITE_BUTTON)
-                .pressurePlate(ModBlocks.FLUORITE_PRESSURE_PLATE);
+                .pressurePlate(ModBlocks.FLUORITE_PRESSURE_PLATE)
+                .fence(ModBlocks.FLUORITE_FENCE)
+                .fenceGate(ModBlocks.FLUORITE_FENCE_GATE)
+                .wall(ModBlocks.FLUORITE_WALL);
+
+        blockModelGenerators.createDoor(ModBlocks.FLUORITE_DOOR);
+        blockModelGenerators.createTrapdoor(ModBlocks.FLUORITE_TRAPDOOR);
     }
 
     @Override
@@ -42,6 +48,8 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.STRAWBERRY, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.TOXIC_GOOP, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.HEALTHY_GOOP, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.RAW_OCEANIUM, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.RAW_TUNGSTEN, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.TUNGSTEN_INGOT, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.OCEANIUM_INGOT, ModelTemplates.FLAT_ITEM);
     }

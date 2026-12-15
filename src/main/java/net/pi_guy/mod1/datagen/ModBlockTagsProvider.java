@@ -28,7 +28,12 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE))
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_ORE))
-                .add(ModBlocks.getRK(ModBlocks.OCEANIUM_ORE));
+                .add(ModBlocks.getRK(ModBlocks.OCEANIUM_ORE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE_GATE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_TRAPDOOR));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BLOCK))
@@ -37,7 +42,14 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_PRESSURE_PLATE))
                 .add(ModBlocks.getRK(ModBlocks.FLUORITE_BUTTON))
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_BLOCK))
-                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_ORE));
+                .add(ModBlocks.getRK(ModBlocks.TUNGSTEN_ORE))
+
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE_GATE))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_WALL))
+
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.FLUORITE_TRAPDOOR));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.RAINBOW_WATCHER))
@@ -49,5 +61,12 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.SLABS).add(ModBlocks.getRK(ModBlocks.FLUORITE_SLAB));
         tag(BlockTags.PRESSURE_PLATES).add(ModBlocks.getRK(ModBlocks.FLUORITE_PRESSURE_PLATE));
         tag(BlockTags.BUTTONS).add(ModBlocks.getRK(ModBlocks.FLUORITE_BUTTON));
+
+        tag(BlockTags.FENCES).add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE));
+        tag(BlockTags.FENCE_GATES).add(ModBlocks.getRK(ModBlocks.FLUORITE_FENCE_GATE));
+        tag(BlockTags.WALLS).add(ModBlocks.getRK(ModBlocks.FLUORITE_WALL));
+
+        tag(BlockTags.DOORS).add(ModBlocks.getRK(ModBlocks.FLUORITE_DOOR));
+        tag(BlockTags.TRAPDOORS).add(ModBlocks.getRK(ModBlocks.FLUORITE_TRAPDOOR));
     }
 }

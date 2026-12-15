@@ -44,6 +44,13 @@ public class ModItems {
         }
     });
 
+    public static final Item OIL = registerItem("oil", properties -> new Item(properties.stacksTo(1)
+            .component(DataComponents.COOKING_FUEL, new CookingFuel(ne))))
+
+    public static final Item RAW_OCEANIUM = registerItem("raw_oceanium", Item::new);
+
+    public static final Item RAW_TUNGSTEN = registerItem("raw_tungsten", Item::new);
+
     public static final Item TUNGSTEN_INGOT = registerItem("tungsten_ingot", Item::new);
 
     public static final Item OCEANIUM_INGOT = registerItem("oceanium_ingot", Item::new);

@@ -35,6 +35,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
             public void buildRecipes() {
                 List<ItemLike> FLUORITE_SMELTABLES = List.of(ModItems.RAW_FLUORITE);
                 List<ItemLike> ALIEN_SMELTABLES = List.of(ModBlocks.ALIEN_OIL_BLOCK);
+                List<ItemLike> OCEANIUM_SMELTABLES = List.of(ModBlocks.OCEANIUM_ORE, ModItems.RAW_OCEANIUM);
+                List<ItemLike> TUNGSTEN_SMELTABLES = List.of(ModBlocks.TUNGSTEN_ORE, ModItems.RAW_TUNGSTEN);
 
 
                 oreSmelting(FLUORITE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.FLUORITE,0.25f,200,"fluorite");
@@ -42,6 +44,13 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
                 oreBlasting(FLUORITE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.FLUORITE,0.25f,200,"fluorite");
                 oreBlasting(ALIEN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.ALIEN_OIL,0.25f,200,"alien_oil");
+                //-----------------------------------------------------------------------------------------------------------------------------------------------
+                oreSmelting(OCEANIUM_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.OCEANIUM_INGOT,0.25f,200,"oceanium");
+                oreSmelting(TUNGSTEN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.TUNGSTEN_INGOT,0.25f,200,"tungsten");
+
+                oreBlasting(OCEANIUM_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.OCEANIUM_INGOT,0.25f,200,"oceanium");
+                oreBlasting(TUNGSTEN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.BLOCKS,ModItems.TUNGSTEN_INGOT,0.25f,200,"tungsten");
+
 
                 nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.FLUORITE, RecipeCategory.BUILDING_BLOCKS, ModBlocks.FLUORITE_BLOCK);
                 nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT, RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTEN_BLOCK);
@@ -81,6 +90,28 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("fluorite")
                         .save(output);
 
+                fenceBuilder(ModBlocks.FLUORITE_FENCE, Ingredient.of(ModItems.FLUORITE))
+                        .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
+                        .group("fluorite")
+                        .save(output);
+
+                fenceGateBuilder(ModBlocks.FLUORITE_FENCE_GATE, Ingredient.of(ModItems.FLUORITE))
+                        .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
+                        .group("fluorite")
+                        .save(output);
+
+                doorBuilder(ModBlocks.FLUORITE_DOOR,Ingredient.of(ModItems.FLUORITE))
+                        .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
+                        .group("fluorite")
+                        .save(output);
+
+                trapdoorBuilder(ModBlocks.FLUORITE_TRAPDOOR,Ingredient.of(ModItems.FLUORITE))
+                        .unlockedBy(getHasName(ModItems.FLUORITE), has(ModItems.FLUORITE))
+                        .group("fluorite")
+                        .save(output);
+
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.FLUORITE_WALL, ModBlocks.FLUORITE_WALL);
+
                 pressurePlate(ModBlocks.FLUORITE_PRESSURE_PLATE, ModItems.FLUORITE);
 
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTONIUM_CARBONATE)
@@ -112,6 +143,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModBlocks.TUNGSTEN_BLOCK), has(ModBlocks.TUNGSTEN_BLOCK))
                         .group("tungsten")
                         .save(output,"tunstonium_carbonate_from_alien_oil");
+
+
             }
         };
     }

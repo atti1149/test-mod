@@ -9,7 +9,7 @@
             {
               "type": "minecraft:item",
               "condition": "minecraft:tool/can_silk_touch",
-              "name": "mod-1:oceanium_ore"
+              "name": "mod-1:tungsten_ore"
             },
             {
               "type": "minecraft:item",
@@ -18,7 +18,7 @@
                   "type": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:uniform",
-                    "max": 2,
+                    "max": 3,
                     "min": 1
                   }
                 },
@@ -31,7 +31,7 @@
                   "type": "minecraft:explosion_decay"
                 }
               ],
-              "name": "mod-1:oceanium_ingot"
+              "name": "mod-1:raw_tungsten"
             }
           ]
         }

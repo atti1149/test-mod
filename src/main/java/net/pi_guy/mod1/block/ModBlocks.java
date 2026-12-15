@@ -16,6 +16,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.pi_guy.mod1.Mod1;
@@ -73,6 +74,31 @@ public class ModBlocks {
                             .noCollision()
                             .strength(0.5f)
                             .pushReaction(PushReaction.POPPED)));
+
+    public static final Block FLUORITE_FENCE=registerBlock("fluorite_fence",
+            properties -> new FenceBlock(properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.AMETHYST)));
+
+    public static final Block FLUORITE_FENCE_GATE=registerBlock("fluorite_fence_gate",
+            properties -> new FenceGateBlock(WoodType.ACACIA, properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.AMETHYST)));
+
+    public static final Block FLUORITE_WALL=registerBlock("fluorite_wall",
+            properties -> new WallBlock(properties.strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.AMETHYST)));
+
+    public static final Block FLUORITE_DOOR = registerBlock("fluorite_door",
+            properties -> new DoorBlock(BlockSetType.ACACIA, properties.strength(3f)
+                    .requiresCorrectToolForDrops().noOcclusion()
+                    .sound(SoundType.IRON)));
+
+    public static final Block FLUORITE_TRAPDOOR = registerBlock("fluorite_trapdoor",
+            properties -> new TrapDoorBlock(BlockSetType.ACACIA, properties.strength(3f)
+                    .requiresCorrectToolForDrops().noOcclusion()
+                    .sound(SoundType.IRON)));
 
 
     //Advanced blocks
