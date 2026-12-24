@@ -28,6 +28,19 @@ public class ModCreativeModeTabs {
 
                     })
                 .build());
+    public static final CreativeModeTab FLUORITE_TOOL_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(Mod1.MOD_ID,"fluorite_tools"),
+            FabricCreativeModeTab.builder().icon(()->new ItemStack(ModItems.FLUORITE))
+                    .title(Component.translatable("creativemodetab.mod-1.fluorite_tools"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.FLUORITE_AXE);
+                        output.accept(ModItems.FLUORITE_PICKAXE);
+                        output.accept(ModItems.FLUORITE_HOE);
+                        output.accept(ModItems.FLUORITE_SHOVEL);
+                        output.accept(ModItems.FLUORITE_SPEAR);
+                        output.accept(ModItems.FLUORITE_SWORD);
+                    })
+                    .build());
     public static final CreativeModeTab FLUORITE_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
             Identifier.fromNamespaceAndPath(Mod1.MOD_ID,"fluorite_blocks"),
             FabricCreativeModeTab.builder().icon(()->new ItemStack(ModBlocks.FLUORITE_BLOCK))

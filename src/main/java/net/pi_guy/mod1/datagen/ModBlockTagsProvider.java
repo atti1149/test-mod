@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.BlockTags;
 import net.pi_guy.mod1.block.ModBlocks;
+import net.pi_guy.mod1.tags.ModTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -56,6 +57,14 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.TUNGSTONIUM_CARBONATE))
                 .add(ModBlocks.getRK(ModBlocks.OCEANIUM_ORE));
 
+        tag(ModTags.Blocks.NEEDS_FLUORITE_TOOL)
+                .add(ModBlocks.getRK(ModBlocks.MYSTIC_BLOCK));
+
+        tag(ModTags.Blocks.INCORRECT_FOR_FLUORITE_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL)
+                .addTag(BlockTags.NEEDS_IRON_TOOL)
+                .addTag(BlockTags.NEEDS_STONE_TOOL);
+
 
         tag(BlockTags.STAIRS).add(ModBlocks.getRK(ModBlocks.FLUORITE_STAIRS));
         tag(BlockTags.SLABS).add(ModBlocks.getRK(ModBlocks.FLUORITE_SLAB));
@@ -68,5 +77,6 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
         tag(BlockTags.DOORS).add(ModBlocks.getRK(ModBlocks.FLUORITE_DOOR));
         tag(BlockTags.TRAPDOORS).add(ModBlocks.getRK(ModBlocks.FLUORITE_TRAPDOOR));
+
     }
 }

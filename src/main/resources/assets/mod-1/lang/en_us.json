@@ -2,7 +2,6 @@
   "item.mod-1.fluorite": "Fluorite",
   "item.mod-1.raw_fluorite": "Raw Fluorite",
   "item.mod-1.alien_oil": "Alien Oil",
-  "item.mod-1.chisel": "Chisel",
   "item.mod-1.strawberry": "Strawberry",
   "item.mod-1.healthy_goop": "Healthy Goop",
   "item.mod-1.toxic_goop": "Toxic Goop",
@@ -10,6 +9,14 @@
   "item.mod-1.oceanium_ingot": "Oceanium Ingot",
   "item.mod-1.raw_oceanium": "Raw Oceanium",
   "item.mod-1.raw_tungsten": "Raw Tungsten",
+
+  "item.mod-1.chisel": "Chisel",
+  "item.mod-1.fluorite_sword": "Fluorite Sword",
+  "item.mod-1.fluorite_pickaxe": "Fluorite Pickaxe",
+  "item.mod-1.fluorite_axe": "Fluorite Axe",
+  "item.mod-1.fluorite_spear": "Fluorite Spear",
+  "item.mod-1.fluorite_shovel": "Fluorite Shovel",
+  "item.mod-1.fluorite_hoe": "Fluorite Hoe",
 
   "block.mod-1.fluorite_block": "Block of Fluorite",
   "block.mod-1.raw_fluorite_block": "Block of Raw Fluorite",
@@ -39,8 +46,9 @@
   "tooltip.mod-1.chisel": "Press §eShift§r for more information!",
   "tooltip.mod-1.chisel.shift_down": "Chisels Blocks into other blocks",
   "tooltip.mod-1.toxic_goop": "Perhaps consider not eating this...",
-  "tooltip.mod-1.alien_oil.shift_down": "A strange variant of coal originating from another planet. §eTwice§r as efficient.",
+  "tooltip.mod-1.alien_oil.shift_down": "A strange variant of coal originating from another planet. §eTwice§r as efficient as it's earth counterpart.",
   "tooltip.mod-1.mystic_block": "Seems quite... §2MAGICAL§r",
   "tooltip.mod-1.alien_oil": "Press §eShift§r for more information!",
-  "tooltip.mod-1.tungstonium_carbonate": "Better than §5Obsidian§"
+  "tooltip.mod-1.tungstonium_carbonate": "Better than §5Obsidian§",
+  "creativemodetab.mod-1.fluorite_tools": "Fluorite Tools"
 }

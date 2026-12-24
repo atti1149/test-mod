@@ -1,2 +1,9 @@
-// 26.3	-999999999-01-01T00:00:00	Mod 1/Tags for minecraft:item
+// 26.4.1	-999999999-01-01T00:00:00	Mod 1/Tags for minecraft:item
+49b7e75d0f2245aed6b90b3001fa6a9ca0269235 data/minecraft/tags/item/axes.json
+e8158beb75cdbea082060eeaf42f5917af3a18ba data/minecraft/tags/item/hoes.json
+448b2023f71e5d1c4fe7a9d7c731aa9e4fb8d4ac data/minecraft/tags/item/pickaxes.json
+2679c2d611dc4ec4c9729b4711eeed66e10be347 data/minecraft/tags/item/shovels.json
+65ccd0b4b480549df88178af44e14f4a6e79694d data/minecraft/tags/item/spears.json
+e89e5cb7b29acf140bdbb72aabe5c91120c77031 data/minecraft/tags/item/swords.json
+d9bdcf855ec10566f5eb0ccc5f989324150b243d data/mod-1/tags/item/fluorite_repair.json
 8b3c4f71e623889740c8e37cbcfaffa11e6efa33 data/mod-1/tags/item/transformable_items.json

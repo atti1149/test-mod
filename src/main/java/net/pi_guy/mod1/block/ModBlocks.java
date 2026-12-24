@@ -13,6 +13,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -29,39 +30,39 @@ public class ModBlocks {
 
     //Standard blocks
     public static final Block FLUORITE_BLOCK = registerBlock("fluorite_block", properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block RAW_FLUORITE_BLOCK = registerBlock("raw_fluorite_block", properties -> new Block(properties.strength(3f)
-            .requiresCorrectToolForDrops().sound(SoundType.NETHERRACK)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.NETHERRACK)));
 
     public static final Block RAINBOW_WATCHER=registerBlock("rainbow_watcher", properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_CLUSTER)));
 
     public static final Block ALIEN_OIL_BLOCK=registerBlock("alien_oil_block",properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
 
     public static final Block TUNGSTEN_BLOCK=registerBlock("tungsten_block", properties -> new Block(properties.strength(7f,7f)
-            .requiresCorrectToolForDrops().sound(SoundType.IRON)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.IRON)));
 
     public static final Block TUNGSTEN_ORE=registerBlock("tungsten_ore", properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
 
     public static final Block TUNGSTONIUM_CARBONATE=registerBlock("tungstonium_carbonate", properties -> new Block(properties.strength(100.0f, 1300.0f)
-            .requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK)),
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.NETHERITE_BLOCK)),
             Component.translatable("tooltip.mod-1.tungstonium_carbonate"));
 
     public static final Block OCEANIUM_ORE = registerBlock("oceanium_ore", properties -> new Block(properties.strength(4f)
-            .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
 
 
     //Stairs, Slabs, & others
     public static final Block FLUORITE_STAIRS=registerBlock("fluorite_stairs",
             properties -> new StairBlock(ModBlocks.FLUORITE_BLOCK.defaultBlockState(),
-                    properties.strength(3f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+                    properties.strength(3f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block FLUORITE_SLAB=registerBlock("fluorite_slab",
             properties -> new SlabBlock(
-                    properties.strength(3f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+                    properties.strength(3f).requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block FLUORITE_BUTTON=registerBlock("fluorite_button",
             properties -> new ButtonBlock(BlockSetType.IRON,20,
@@ -78,32 +79,32 @@ public class ModBlocks {
     public static final Block FLUORITE_FENCE=registerBlock("fluorite_fence",
             properties -> new FenceBlock(properties.strength(3f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.AMETHYST)));
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block FLUORITE_FENCE_GATE=registerBlock("fluorite_fence_gate",
             properties -> new FenceGateBlock(WoodType.ACACIA, properties.strength(3f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.AMETHYST)));
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block FLUORITE_WALL=registerBlock("fluorite_wall",
             properties -> new WallBlock(properties.strength(3f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.AMETHYST)));
+                    .sound(BlockSoundSets.AMETHYST_BLOCK)));
 
     public static final Block FLUORITE_DOOR = registerBlock("fluorite_door",
-            properties -> new DoorBlock(BlockSetType.ACACIA, properties.strength(3f)
+            properties -> new DoorBlock(BlockSetType.DEFAULT_WOOD, properties.strength(3f)
                     .requiresCorrectToolForDrops().noOcclusion()
-                    .sound(SoundType.IRON)));
+                    .sound(BlockSoundSets.IRON)));
 
     public static final Block FLUORITE_TRAPDOOR = registerBlock("fluorite_trapdoor",
-            properties -> new TrapDoorBlock(BlockSetType.ACACIA, properties.strength(3f)
+            properties -> new TrapDoorBlock(BlockSetType.DEFAULT_WOOD, properties.strength(3f)
                     .requiresCorrectToolForDrops().noOcclusion()
-                    .sound(SoundType.IRON)));
+                    .sound(BlockSoundSets.IRON)));
 
 
     //Advanced blocks
     public static final Block MYSTIC_BLOCK=registerBlock("mystic_block",properties -> new MysticBlock(properties.strength(2f)
-            .requiresCorrectToolForDrops().sound(SoundType.WOOL)), Component.translatable("tooltip.mod-1.mystic_block"));
+            .requiresCorrectToolForDrops().sound(BlockSoundSets.WOOL)), Component.translatable("tooltip.mod-1.mystic_block"));
 
 
     //Helper methods :D

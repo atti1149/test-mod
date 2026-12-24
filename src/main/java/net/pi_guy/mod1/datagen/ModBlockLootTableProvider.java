@@ -17,6 +17,7 @@ import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.pi_guy.mod1.block.ModBlocks;
 import net.pi_guy.mod1.item.ModItems;
+import net.pi_guy.mod1.tags.ModTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -51,6 +52,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         dropSelf(ModBlocks.FLUORITE_TRAPDOOR);
         add(ModBlocks.FLUORITE_DOOR, this::createDoorTable);
+
 
     }
 

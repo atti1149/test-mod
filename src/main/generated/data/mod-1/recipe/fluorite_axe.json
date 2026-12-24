@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "fluorite",
+  "key": {
+    "F": "mod-1:fluorite",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "FF",
+    "SF",
+    "S "
+  ],
+  "result": {
+    "id": "mod-1:fluorite_axe"
+  }
+}

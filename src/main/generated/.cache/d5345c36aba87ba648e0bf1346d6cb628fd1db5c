@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Mod 1/Block Loot Tables
+// 26.4.1	-999999999-01-01T00:00:00	Mod 1/Block Loot Tables
 e95d047014b41ada83fedbed42e7078f69ae36a9 data/mod-1/loot_table/blocks/alien_oil_block.json
 a8186159a439c8a2184e127d732e9cc9d8fec458 data/mod-1/loot_table/blocks/fluorite_block.json
 055f121e8bf2bd6bb3c60dd6d08c6f136d0489f0 data/mod-1/loot_table/blocks/fluorite_button.json

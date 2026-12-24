@@ -7,12 +7,10 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.references.ItemIds;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.CookingFuel;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
@@ -44,8 +42,7 @@ public class ModItems {
         }
     });
 
-    public static final Item OIL = registerItem("oil", properties -> new Item(properties.stacksTo(1)
-            .component(DataComponents.COOKING_FUEL, new CookingFuel(ne))))
+
 
     public static final Item RAW_OCEANIUM = registerItem("raw_oceanium", Item::new);
 
@@ -56,8 +53,27 @@ public class ModItems {
     public static final Item OCEANIUM_INGOT = registerItem("oceanium_ingot", Item::new);
 
 
-    //Advanced Items
+    //Advanced Items / tools
     public static final Item CHISEL=registerItem("chisel", properties -> new ChiselItem(properties.durability(32)));
+
+    public static final Item FLUORITE_SWORD = registerItem("fluorite_sword",
+            properties -> new Item(properties.sword(ModToolMaterials.FLUORITE,3,-2.4f)));
+
+    public static final Item FLUORITE_PICKAXE = registerItem("fluorite_pickaxe",
+            properties -> new Item(properties.pickaxe(ModToolMaterials.FLUORITE,1,-2.8f)));
+
+    public static final Item FLUORITE_SHOVEL = registerItem("fluorite_shovel",
+            properties -> new Item(properties.shovel(ModToolMaterials.FLUORITE, 1.5F, -3.0f)));
+
+    public static final Item FLUORITE_AXE = registerItem("fluorite_axe",
+            properties -> new Item(properties.axe(ModToolMaterials.FLUORITE, 6F, -3.2f)));
+
+    public static final Item FLUORITE_HOE = registerItem("fluorite_hoe",
+            properties -> new Item(properties.hoe(ModToolMaterials.FLUORITE, 0F, -3.0f)));
+
+    public static final Item FLUORITE_SPEAR = registerItem("fluorite_spear",
+            properties -> new Item(properties.spear(ModToolMaterials.FLUORITE, 0.95F, 0.95F, 0.6F,
+                    2.5F, 11.0F, 6.75F, 5.1F, 11.25F, 4.6F)));
 
     //Foods
     public static final Item STRAWBERRY = registerItem("strawberry", properties -> new Item(properties

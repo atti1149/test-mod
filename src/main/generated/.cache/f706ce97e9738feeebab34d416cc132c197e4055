@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Mod 1/Mod-1 Recipes
+// 26.4.1	-999999999-01-01T00:00:00	Mod 1/Mod-1 Recipes
 aca324e31455bac60c4399b2a06935215e731e14 data/mod-1/advancement/recipes/building_blocks/fluorite_block.json
 bea295c3576004e6184150b9941044839a088f34 data/mod-1/advancement/recipes/building_blocks/fluorite_slab.json
 a807353d5204b219527261cf2c3d6cb5a0eae08f data/mod-1/advancement/recipes/building_blocks/fluorite_stairs.json
@@ -7,6 +7,8 @@ a807353d5204b219527261cf2c3d6cb5a0eae08f data/mod-1/advancement/recipes/building
 6b516f028fa9c75361155db814735f7c371a20ff data/mod-1/advancement/recipes/building_blocks/tungstonium_carbonate_from_charcoal.json
 fced1d3b6fdd34717db33807d7b19971b9c526c0 data/mod-1/advancement/recipes/building_blocks/tungstonium_carbonate_from_coal.json
 aef9d248e356e879905b8207adb4ba2f9b0e6d66 data/mod-1/advancement/recipes/building_blocks/tunstonium_carbonate_from_alien_oil.json
+ac84fc12b23c61032355bf464b6f60fded0f9188 data/mod-1/advancement/recipes/combat/fluorite_spear.json
+fc6bb19deedf5aba92bd8fad1d1f7f8d443f6af6 data/mod-1/advancement/recipes/combat/fluorite_sword.json
 e5e2d217a16bfc67fa198c68cc58267d8d55b79f data/mod-1/advancement/recipes/decorations/fluorite_fence.json
 883fc21248ec2a2db14c09872c3891cd89ff0e7f data/mod-1/advancement/recipes/misc/alien_oil_from_blasting_alien_oil_block.json
 e7745bca40a7143a06640b3b4054bf6de544a37b data/mod-1/advancement/recipes/misc/alien_oil_from_smelting_alien_oil_block.json
@@ -30,10 +32,15 @@ c2247b3ef9bd1f3af9eafc059d84c479516a1888 data/mod-1/advancement/recipes/redstone
 f494e9bed7cc62dc087bd709ccd2804d78738e0a data/mod-1/advancement/recipes/redstone/fluorite_fence_gate.json
 63807ab9bf2f2c33065fd78252cd567056c46b63 data/mod-1/advancement/recipes/redstone/fluorite_pressure_plate.json
 263788f48108b595ef51c7b0fe5cdd1c52504472 data/mod-1/advancement/recipes/redstone/fluorite_trapdoor.json
+bb566b8260bc10ce63ba64c53720c0281b424c76 data/mod-1/advancement/recipes/tools/fluorite_axe.json
+01e5319652aa178ac8e0db14cf98fc36b89f7a2a data/mod-1/advancement/recipes/tools/fluorite_hoe.json
+e968c3e40715dcbdaf15a9a033d1bf8148144038 data/mod-1/advancement/recipes/tools/fluorite_pickaxe.json
+84f96eb1c4b469ca361464fb0a47a9532fe56a57 data/mod-1/advancement/recipes/tools/fluorite_shovel.json
 cd0b6dd921f444401437a4260f9e62b31fc573ab data/mod-1/recipe/alien_oil_from_blasting_alien_oil_block.json
 44c46dbcc208179cfdbd83c5f0baaec7e5419ef4 data/mod-1/recipe/alien_oil_from_smelting_alien_oil_block.json
 75de16fe4cf6ea6a19a4fbfdddf24f89fa4d450e data/mod-1/recipe/chisel.json
 44894bbc85df7a29aed5ea47279a6c65dea10b47 data/mod-1/recipe/fluorite.json
+1aa32f098404d301c0e6206b2fd7916a8fa4980c data/mod-1/recipe/fluorite_axe.json
 00842b5da69dd0842c9ba636441799218bd443f9 data/mod-1/recipe/fluorite_block.json
 b74bbb5d1f2947808a53c0f7ab552b3b81fb1f86 data/mod-1/recipe/fluorite_button.json
 7328b230c1e978f14e3fd877c6c3055b7d73ae13 data/mod-1/recipe/fluorite_door.json
@@ -41,9 +48,14 @@ c36a5ae1a527d0f89ecc8f38693f25169f0d3f2f data/mod-1/recipe/fluorite_fence.json
 f73940f84ec6ebd69186bfbbdf9b3d7c36424f00 data/mod-1/recipe/fluorite_fence_gate.json
 540732648056d9ab8ce47008da6086791447bd0f data/mod-1/recipe/fluorite_from_blasting_raw_fluorite.json
 e5cc4b19a9da0441116af1b1964515ba156ae91f data/mod-1/recipe/fluorite_from_smelting_raw_fluorite.json
+d7e80a770ec59fec6a15a85b0e03f3cb3ea24497 data/mod-1/recipe/fluorite_hoe.json
+e71ad6713deaf380b0f48207f5f36a3f45fd8a9b data/mod-1/recipe/fluorite_pickaxe.json
 35b271241088026b51025c38793323bc97f6314d data/mod-1/recipe/fluorite_pressure_plate.json
+992f50dc59e5c1e88b1eba5a57e7e60590893d0d data/mod-1/recipe/fluorite_shovel.json
 bdf3b40979b37331c723301237433ec78100f6fb data/mod-1/recipe/fluorite_slab.json
+90d4aa065348367fced3f5a12e042779b12e3c11 data/mod-1/recipe/fluorite_spear.json
 e309ebcab75c1af90e499ba6f8ccbdcd2769ebdb data/mod-1/recipe/fluorite_stairs.json
+9556c9ab511da25bab458703ddcb00fecac8b6d4 data/mod-1/recipe/fluorite_sword.json
 ae0336b92ef731635c0a8eef27f28ae0cf94470a data/mod-1/recipe/fluorite_trapdoor.json
 fc1e0f85f1314a14cdadf7dbd8a3fba0c0614334 data/mod-1/recipe/fluorite_wall.json
 f2545f525f0ee96a8496576f605eb2a11ad83870 data/mod-1/recipe/oceanium_ingot_from_blasting_oceanium_ore.json

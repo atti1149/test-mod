@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Mod 1/Tags for minecraft:block
+// 26.4.1	-999999999-01-01T00:00:00	Mod 1/Tags for minecraft:block
 b29dbb41da5ce56ede8b44cc05c942ea901229ba data/minecraft/tags/block/buttons.json
 b90baae67a04f49216e1e051caa8b95c3ba929d9 data/minecraft/tags/block/doors.json
 d3c608444958adc07b0b344038533b70d537347e data/minecraft/tags/block/fence_gates.json
@@ -11,3 +11,5 @@ bbe1d06898fdc04a0b50a92a68a500ff51eccde2 data/minecraft/tags/block/slabs.json
 b2f312081c430f093c8ee5e57004564ea3b73aeb data/minecraft/tags/block/stairs.json
 035b699c0d013a2990946e84393b2f2ed33e0d5a data/minecraft/tags/block/trapdoors.json
 e318fc5fc4e52d463c9dc92a984cb74886a08c56 data/minecraft/tags/block/walls.json
+a249c46329a41538f49a564e1f14338aaf1be5a0 data/mod-1/tags/block/incorrect_for_fluorite_tool.json
+708063ed671c624ec5440282f460b9d179a362d0 data/mod-1/tags/block/needs_fluorite_tool.json
